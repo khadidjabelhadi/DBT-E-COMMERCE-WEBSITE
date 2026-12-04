@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Products – Djawed</title>
+<meta name="description" content="Browse laptops, desktops, monitors and accessories.">
+<meta name="theme-color" content="#fafaf5">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/store.css">
+</head>
+<body data-page="products">
+<div id="site-header"></div>
+<main class="page rs">
+  <p class="crumb" id="rs-crumb"></p>
+  <h1 id="rs-title"></h1>
+  <p class="rs__sub" id="rs-sub"></p>
+  <div class="rs__cols">
+    <aside class="flt" id="rs-filters" aria-label="Filters"></aside>
+    <section>
+      <div class="rs__bar"><p class="rs__count" id="rs-count" aria-live="polite"></p><div class="sort" id="rs-sort"></div></div>
+      <div class="rs__grid" id="rs-grid"></div>
+      <nav class="pg" id="rs-pager" aria-label="Pagination"></nav>
+    </section>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script type="module" src="/js/pages/products.js"></script>
+</body>
+</html>

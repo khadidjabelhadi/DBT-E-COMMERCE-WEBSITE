@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us – Djawed</title>
+<meta name="description" content="Contact the Djawed team about business orders, bulk purchases and recommendations.">
+<meta name="theme-color" content="#fafaf5">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/store.css">
+</head>
+<body data-page="contact">
+<div id="site-header"></div>
+<main class="page ct">
+  <p class="crumb"><a href="/" data-i18n="crumb.home">Home</a>  /  <span data-i18n="ct.crumb">Contact us</span></p>
+  <h1 data-i18n="ct.h">Let’s move your business forward.</h1>
+  <p class="ct__lead" data-i18n="ct.p">Planning an office upgrade, a bulk order or a partnership? We’re ready to help.</p>
+  <div class="ct__cols">
+    <aside class="ct__card">
+      <h2 data-i18n="ct.card.h">Get in touch.
+Find us here.</h2>
+      <p class="ct__cardp" data-i18n="ct.card.p">Our location and contact details,
+all in one place.</p>
+      <div class="ct__items">
+        <div class="ct__it"><i>01</i><b data-i18n="ct.loc">Business location</b><div id="ct-addr">[Street address]<br>[City, postal code, country]</div></div>
+        <div class="ct__it"><i>02</i><b data-i18n="ct.phone">Phone number</b><div id="ct-phone">[Business phone number]</div></div>
+        <div class="ct__it"><i>03</i><b data-i18n="ct.email">Email address</b><div id="ct-email">[Business email address]</div></div>
+      </div>
+      <hr class="ct__rule">
+      <p class="ct__enq" data-i18n="ct.enq">BUSINESS ENQUIRIES</p>
+      <p class="ct__reply" data-i18n="ct.reply">Our team typically replies within 1–2 business days.</p>
+    </aside>
+    <section class="ct__form">
+      <h2 data-i18n="ct.form.h">Send us a message</h2>
+      <p class="ct__req" data-i18n="ct.req">Fields marked * are required.</p>
+      <form id="ct-form" novalidate>
+        <div class="ct__fields">
+          <div class="ct__row">
+            <div class="sfld"><label for="c-name" data-i18n="ct.name">Full name *</label><input class="sin" id="c-name" name="name" autocomplete="name" maxlength="100" placeholder="Your full name" data-i18n-ph="ct.name.ph"></div>
+            <div class="sfld"><label for="c-email" data-i18n="ct.email.l">Email *</label><input class="sin" id="c-email" name="email" type="email" autocomplete="email" maxlength="160" placeholder="you@example.com" data-i18n-ph="ct.email.ph"></div>
+          </div>
+          <div class="ct__row">
+            <div class="sfld"><label for="c-phone" data-i18n="ct.phone.l">Phone number *</label><input class="sin" id="c-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="Your phone number" data-i18n-ph="ct.phone.ph"></div>
+          </div>
+          <div class="sfld"><label for="c-msg" data-i18n="ct.msg">Your message *</label><textarea class="sin" id="c-msg" name="message" maxlength="4000" placeholder="Write your message here…" data-i18n-ph="ct.msg.ph"></textarea></div>
+        </div>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="ct__send"><button class="btn" type="submit" data-i18n="ct.send">Send message  →</button><p class="ct__msg" id="ct-out" role="status"></p></div>
+      </form>
+    </section>
+  </div>
+  <div class="ct__map" id="ct-map" hidden></div>
+  
+</main>
+<div id="site-footer"></div>
+<script type="module" src="/js/pages/contact.js"></script>
+</body>
+</html>
