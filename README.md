@@ -1,9 +1,9 @@
 # Djawed – business technology store
 
-A complete store built from your Figma design ("DBT"): storefront, order requests, contact form and a private admin dashboard.
+A complete store built from Figma design : storefront, order requests, contact form and a private admin dashboard.
 
 - **Storefront:** Home, Search/Browse (filters, sort, pagination), Product details, Cart → order request, Order confirmation, Contact. English / French switch (EN | FR in the top bar).
-- **Admin (only you):** sign in with the **"Admin log in →"** button in the footer. Two pages: **Orders** (track every order: Received → Confirmed → Shipped → Delivered) and **Products** (add, edit, delete, upload photos, stock and availability).
+- **Admin:** sign in with the **"Admin log in →"** button in the footer. Two pages: **Orders** (track every order: Received → Confirmed → Shipped → Delivered) and **Products** (add, edit, delete, upload photos, stock and availability).
 - **Orders:** customers enter name, phone, address (email optional). No online payment: your team contacts them to confirm.
 - **Contact form:** full name, email, phone and message are required. Messages are saved in the database and (optionally) e-mailed to you.
 
@@ -15,7 +15,7 @@ A complete store built from your Figma design ("DBT"): storefront, order request
 | Backend | Node.js + Express | One small server serves the pages and the API |
 | Database | SQLite (built into Node 22.5+) | One file, no database server to install, pay for or secure |
 
-Requires **Node.js 22.13 or newer** (you have 25.x – perfect).
+Requires **Node.js 22.13 or newer**.
 
 ## Run it on your computer (Windows)
 
