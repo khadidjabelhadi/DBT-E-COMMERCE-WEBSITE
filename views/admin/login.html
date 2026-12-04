@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin sign in – Djawed</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fafaf5">
+<link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/inter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/base.css">
+<link rel="stylesheet" href="/css/store.css">
+</head>
+<body data-page="login">
+<div id="site-header"></div>
+<main class="page lg">
+  <p class="crumb"><a href="/">Home</a>  /  Admin sign in</p>
+  <div class="lg__cols">
+    <aside class="lg__card" aria-hidden="true">
+      <p class="lg__eye">YOUR WORKSPACE, CONNECTED</p>
+      <h2>Your store.
+Your control.</h2>
+      <p class="lg__lead">Keep your orders and catalog moving.</p>
+      <div class="lg__img"></div>
+      <p class="lg__tags">Track orders    ·    Manage stock    ·    Grow your catalog</p>
+    </aside>
+    <section class="lg__form">
+      <h1>Admin sign in</h1>
+      <p class="lead">Sign in to manage your Djawed store.</p>
+      <form id="login-form" novalidate>
+        <div class="sfld"><label for="l-user">Username</label><input class="sin" id="l-user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Your username" required></div>
+        <div class="sfld"><label for="l-pass">Password</label>
+          <div class="lg__pw"><input class="sin" id="l-pass" name="password" type="password" autocomplete="current-password" placeholder="••••••••••••" required><button class="lg__show" type="button" id="l-show" aria-controls="l-pass">Show</button></div></div>
+        <div class="lg__opts">
+          <label class="chk"><input type="checkbox" name="remember" id="l-rem"><i></i><span>Remember me</span></label>
+          <a class="lg__forgot" href="#" id="l-forgot">Forgot password?</a>
+        </div>
+        <p class="lg__hint" id="l-hint" hidden>Forgot your password? Ask the site owner to set a new one.</p>
+        <button class="btn" type="submit" id="l-submit">Log in to dashboard  →</button>
+        <p class="form-msg lg__err" id="l-err" role="alert" hidden></p>
+      </form>
+      <a class="lg__back" href="/">← Back to home</a>
+      <p class="lg__note">Restricted area · Authorized access only.</p>
+    </section>
+  </div>
+</main>
+<div id="site-footer"></div>
+<script type="module" src="/js/admin/login.js"></script>
+</body>
+</html>
