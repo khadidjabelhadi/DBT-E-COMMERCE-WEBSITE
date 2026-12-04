@@ -1,0 +1,19 @@
+{
+  "name": "djawed-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Djawed – business technology store: storefront, order requests and admin dashboard",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "messages": "node server/print-messages.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "express": "^4.22.3",
+    "nodemailer": "^10.6.2"
+  }
+}
